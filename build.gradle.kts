@@ -19,7 +19,7 @@ repositories {
 
 dependencyManagement {
     imports {
-        mavenBom("software.amazon.awssdk:bom:2.61.3")
+        mavenBom("software.amazon.awssdk:bom:2.61.7")
     }
 }
 
